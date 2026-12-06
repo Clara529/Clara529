@@ -1,7 +1,7 @@
 
 # Hola, mi nombre es Clara 👋
-![GitHub followers](https://img.shields.io/github/followers/Clara529?style=social) 
-![GitHub User's stars](https://img.shields.io/github/stars/Clara59?style=social) 
+![GitHub followers](https://img.shields.io/github/followers/Clara529?style=social)
+![GitHub User's stars](https://img.shields.io/github/stars/Clara529?style=social)
 
 
 ## Sobre mí :
@@ -13,7 +13,13 @@
 
 <br>
 
-## Contacta conmigo ☕ :
+## 💻 Lenguajes más utilizados 
+
+<p align="center">
+  <img src="./assets/languages.dark.svg" width="500">
+</p>
+
+## ☕ Contacta conmigo:
 
 <br>
 
@@ -23,7 +29,7 @@
 
 <br>
 
-## En qué soy buena 🧑‍💻 :
+## 🛠️ Tecnologías y herramientas:
 
 <br>
 
