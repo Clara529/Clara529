@@ -1,13 +1,11 @@
 
 # Hola, mi nombre es Clara 👋
-![GitHub followers](https://img.shields.io/github/followers/Clara529?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/Clara529?style=social)
 
 
 ## Sobre mí :
 
-- 🏢 Actualmente cursando Grado Superior en Desarrollo de Aplicaciones Multiplataforma en [Instituto Ies Joan Ramis i Ramis](http://www.iesjoanramis.org/)
-- 🎓 Titulada en Grado Medio de Sistemas Microinformáticos y Redes en [Instituto Ies Joan Ramis i Ramis](http://www.iesjoanramis.org/)
+- 🏢 Actualmente cursando Grado Superior en Desarrollo de Aplicaciones Multiplataforma
+- 🎓 Titulada en Grado Medio de Sistemas Microinformáticos y Redes
 - 🏡 Vivo en **Baleares**
 - ⚡ **Hobbies** : 🍕 🎮 🎨 🎥 🎧 🖥️
 
