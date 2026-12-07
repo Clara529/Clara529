@@ -21,9 +21,7 @@
 
 <br>
 
-[![@CLARAMENTE.07](https://img.icons8.com/fluency/48/000000/instagram-new.png "@anushkawijegoonawardana97")](https://www.instagram.com/claramente.07/) 
 [![@clara-olives-bonilla](https://img.icons8.com/fluency/48/000000/linkedin.png "@anushkawijegoonawardana97")](https://www.linkedin.com/in/clara-olives-bonilla/) 
-[![@ClaraA_035](https://img.icons8.com/fluency/48/000000/twitter-squared.png "@anushka_wije")](https://twitter.com/ClaraA_035)
 
 <br>
 
